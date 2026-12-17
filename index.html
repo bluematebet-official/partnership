@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueMateBet | Partnership Tracking</title>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8XLNMYPZVR"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-8XLNMYPZVR');
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:radial-gradient(ellipse at top,#103b45,#030b10 65%,#000);
+font-family:Arial,sans-serif;
+color:#fff;
+padding:20px;
+}
+.card{
+width:100%;
+max-width:390px;
+padding:32px 24px;
+text-align:center;
+border:1px solid #00e5ff80;
+border-radius:24px;
+background:linear-gradient(145deg,#123640,#06141c);
+box-shadow:0 0 35px #00e5ff25,inset 0 1px 3px #ffffff30;
+}
+.logo{
+width:150px;
+max-width:100%;
+margin-bottom:12px;
+}
+h1{
+font-size:24px;
+color:#80ffff;
+margin:8px 0;
+}
+.subtitle{
+color:#a5cbd2;
+font-size:14px;
+}
+.countdown{
+font-size:48px;
+font-weight:bold;
+color:#80ffff;
+margin:24px 0;
+text-shadow:0 0 20px #00e5ff80;
+}
+.button{
+display:block;
+padding:15px;
+border-radius:14px;
+background:linear-gradient(135deg,#80ffff,#009bb5);
+color:#03151b;
+font-size:15px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 0 18px #00e5ff40;
+}
+.destination{
+margin-top:20px;
+font-size:12px;
+color:#a5cbd2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<img class="logo" src="https://static.gwvkyk.com/media/e267db18822b6bfcab9c8.png" alt="BlueMateBet">
+<h1>BlueMateBet</h1>
+<p class="subtitle">Redirecting you in...</p>
+<div class="countdown" id="countdown">3</div>
+
+<a class="button" id="continueBtn" href="https://bluematebet.vip/RFA561790A0">CONTINUE NOW</a>
+
+<p class="destination">Destination: bluematebet.vip</p>
+</div>
+
+<script>
+const destination = 'https://bluematebet.vip/RFA561790A0';
+let seconds = 3;
+let redirected = false;
+
+const timer = setInterval(function(){
+seconds--;
+document.getElementById('countdown').textContent = seconds;
+
+if(seconds <= 0){
+clearInterval(timer);
+if(redirected) return;
+redirected = true;
+
+const go = function(){
+window.location.replace(destination);
+};
+
+setTimeout(go, 800);
+
+gtag('event', 'auto_redirect', {
+link_url: destination,
+traffic_source: 'partnership',
+event_callback: go,
+event_timeout: 800
+});
+}
+}, 1000);
+
+document.getElementById('continueBtn').addEventListener('click', function(){
+clearInterval(timer);
+redirected = true;
+});
+</script>
+
+</body>
+</html>
